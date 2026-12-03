@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Oybek Yuldashev 👋
 
-<!--
-**oybekyuldashevv/oybekyuldashevv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Developer building web apps and games. I like clean UI, smooth animations and products that work offline and on mobile.
 
-Here are some ideas to get you started:
+## 🛠 What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?logo=netlify&logoColor=white)
+
+## 🚀 Projects
+
+- **[PlayCheck](https://checkyourpc.netlify.app)**: a web tool for checking your PC, available in Russian and Uzbek. Live demo hosted on Netlify.
+- **[Block Puzzle](https://prismdropgg.netlify.app)**: an offline-first puzzle game (PWA) on HTML5 canvas with vanilla JS, multiple game modes, missions and achievements; packaged for Android with Capacitor. [Play online](https://prismdropgg.netlify.app)
+
+## 📫 Contact
+
+- Telegram: [@n1ro_11](https://t.me/n1ro_11)
+- Email: oybek.yuldashev.7700@gmail.com
+
+---
+⭐ Feel free to explore my repositories.
